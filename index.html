@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDÓMITO — Casa de Montaña | Villa Los Coihues, Bariloche</title>
+  <meta
+    name="description"
+    content="Hostel boutique en Villa Los Coihues, Lago Gutiérrez, San Carlos de Bariloche. Habitaciones con baño privado, silencio nocturno y desayuno casero a pasos del lago."
+  />
+
+  <!-- Google Fonts: Big Shoulders Display, IBM Plex Sans & IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kraft: {
+              light: '#EDE4D8',
+              mid: '#D6C2AA',
+              ivory: '#F7F3EC',
+            },
+            ink: {
+              DEFAULT: '#1F241F',
+              muted: '#2C332C',
+            },
+          },
+          fontFamily: {
+            display: ['"Big Shoulders Display"', 'sans-serif'],
+            sans: ['"IBM Plex Sans"', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+          borderRadius: {
+            none: '0px',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    *, *::before, *::after {
+      border-radius: 0 !important;
+    }
+
+    body {
+      background-color: #EDE4D8;
+      color: #1F241F;
+      font-family: 'IBM Plex Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background-color: #1F241F;
+      color: #EDE4D8;
+    }
+
+    .editorial-map {
+      filter: grayscale(35%) sepia(12%) contrast(1.04);
+      transition: filter 300ms ease;
+    }
+
+    .editorial-map:hover {
+      filter: grayscale(8%) sepia(5%) contrast(1.02);
+    }
+  </style>
+</head>
+<body class="bg-[#EDE4D8] text-[#1F241F] antialiased">
+
+  <!-- BARRA SUPERIOR DE DEMOSTRACIÓN -->
+  <div class="bg-[#1F241F] text-[#EDE4D8] border-b border-[#EDE4D8]/20">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 flex items-center justify-center sm:justify-between gap-4">
+      <p class="font-mono font-medium text-xs uppercase tracking-[0.14em] text-center sm:text-left">
+        VERSIÓN DEMO — PROTOTIPO WEB POR
+        <a
+          href="https://github.com/Nehuen627"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline underline-offset-4 font-semibold hover:text-[#D6C2AA] transition-colors"
+        >NEHUEN</a>
+      </p>
+      <span class="hidden sm:inline-block font-mono font-medium text-xs uppercase tracking-[0.14em] text-[#EDE4D8]/85">
+        VILLA LOS COIHUES · LAGO GUTIÉRREZ · BARILOCHE
+      </span>
+    </div>
+  </div>
+
+  <!-- 1. HEADER ARQUITECTÓNICO -->
+  <header class="sticky top-0 z-40 bg-[#EDE4D8] border-b border-[#1F241F]/25">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+
+        <!-- Izquierda: Logo + Marca tipográfica -->
+        <a href="#inicio" class="flex items-center gap-3.5 group shrink-0">
+          <div class="h-10 w-16 sm:h-11 sm:w-20 border border-[#1F241F]/30 overflow-hidden bg-[#D6C2AA] shrink-0">
+            <img
+              src="logo.jpg"
+              alt="Logo INDÓMITO Casa de Montaña"
+              class="w-full h-full object-cover object-center"
+            />
+          </div>
+          <div class="flex flex-col leading-none">
+            <span class="font-display font-extrabold text-2xl sm:text-3xl uppercase tracking-[0.04em] text-[#1F241F] leading-[0.88]">
+              INDÓMITO
+            </span>
+            <span class="font-mono font-semibold text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-[#2C332C] mt-1">
+              CASA DE MONTAÑA
+            </span>
+          </div>
+        </a>
+
+        <!-- Centro / Derecha: Navegación Desktop -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a
+            href="#habitaciones"
+            class="font-mono font-semibold text-[13px] uppercase tracking-[0.12em] text-[#1F241F] hover:text-[#2C332C] transition-colors py-1 border-b-2 border-transparent hover:border-[#1F241F]"
+          >
+            HABITACIONES
+          </a>
+          <a
+            href="#la-casa"
+            class="font-mono font-semibold text-[13px] uppercase tracking-[0.12em] text-[#1F241F] hover:text-[#2C332C] transition-colors py-1 border-b-2 border-transparent hover:border-[#1F241F]"
+          >
+            LA CASA
+          </a>
+          <a
+            href="#el-lugar"
+            class="font-mono font-semibold text-[13px] uppercase tracking-[0.12em] text-[#1F241F] hover:text-[#2C332C] transition-colors py-1 border-b-2 border-transparent hover:border-[#1F241F]"
+          >
+            EL LUGAR
+          </a>
+          <a
+            href="#resenas"
+            class="font-mono font-semibold text-[13px] uppercase tracking-[0.12em] text-[#1F241F] hover:text-[#2C332C] transition-colors py-1 border-b-2 border-transparent hover:border-[#1F241F]"
+          >
+            RESEÑAS
+          </a>
+          <a
+            href="#ubicacion"
+            class="font-mono font-semibold text-[13px] uppercase tracking-[0.12em] text-[#1F241F] hover:text-[#2C332C] transition-colors py-1 border-b-2 border-transparent hover:border-[#1F241F]"
+          >
+            UBICACIÓN
+          </a>
+        </nav>
+
+        <!-- Derecha: Botón Consultar Fechas + Menú Mobile -->
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="showDemoAlert()"
+            class="rounded-none bg-[#1F241F] text-[#EDE4D8] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-4 sm:px-6 py-3 border border-[#1F241F] hover:bg-transparent hover:text-[#1F241F] transition-colors cursor-pointer"
+          >
+            CONSULTAR FECHAS
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="lg:hidden rounded-none w-10 h-10 flex items-center justify-center border border-[#1F241F]/40 text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] transition-colors cursor-pointer"
+          >
+            <i data-lucide="menu" id="icon-menu-open" class="w-5 h-5"></i>
+            <i data-lucide="x" id="icon-menu-close" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Mobile desplegable arquitectónico -->
+    <nav
+      id="mobile-menu"
+      aria-label="Navegación móvil"
+      class="hidden lg:hidden bg-[#F7F3EC] border-t border-[#1F241F]/25"
+    >
+      <div class="divide-y divide-[#1F241F]/25">
+        <a
+          href="#habitaciones"
+          class="mobile-nav-link flex items-center justify-between px-4 sm:px-6 py-4 font-mono font-semibold text-[13px] uppercase tracking-[0.14em] text-[#1F241F] hover:bg-[#EDE4D8] transition-colors"
+        >
+          <span>01 / HABITACIONES</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#1F241F]"></i>
+        </a>
+        <a
+          href="#la-casa"
+          class="mobile-nav-link flex items-center justify-between px-4 sm:px-6 py-4 font-mono font-semibold text-[13px] uppercase tracking-[0.14em] text-[#1F241F] hover:bg-[#EDE4D8] transition-colors"
+        >
+          <span>02 / LA CASA</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#1F241F]"></i>
+        </a>
+        <a
+          href="#el-lugar"
+          class="mobile-nav-link flex items-center justify-between px-4 sm:px-6 py-4 font-mono font-semibold text-[13px] uppercase tracking-[0.14em] text-[#1F241F] hover:bg-[#EDE4D8] transition-colors"
+        >
+          <span>03 / EL LUGAR</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#1F241F]"></i>
+        </a>
+        <a
+          href="#resenas"
+          class="mobile-nav-link flex items-center justify-between px-4 sm:px-6 py-4 font-mono font-semibold text-[13px] uppercase tracking-[0.14em] text-[#1F241F] hover:bg-[#EDE4D8] transition-colors"
+        >
+          <span>04 / RESEÑAS</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#1F241F]"></i>
+        </a>
+        <a
+          href="#ubicacion"
+          class="mobile-nav-link flex items-center justify-between px-4 sm:px-6 py-4 font-mono font-semibold text-[13px] uppercase tracking-[0.14em] text-[#1F241F] hover:bg-[#EDE4D8] transition-colors"
+        >
+          <span>05 / UBICACIÓN</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#1F241F]"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+
+    <!-- 2. HERO EDITORIAL ASIMÉTRICO -->
+    <section class="border-b border-[#1F241F]/25">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Bloque tipográfico (5 columnas en desktop) -->
+        <div class="lg:col-span-5 px-4 sm:px-6 lg:px-10 py-10 sm:py-14 lg:py-16 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#1F241F]/25">
+          <div>
+            <!-- Etiqueta monoespaciada -->
+            <div class="pb-5 mb-8 border-b border-[#1F241F]/25">
+              <p class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.11em] text-[#1F241F] leading-relaxed">
+                4.7 ★ · 243 RESEÑAS EN GOOGLE · LAGO GUTIÉRREZ, BARILOCHE
+              </p>
+            </div>
+
+            <!-- Título y subtítulo espaciado -->
+            <h1 class="font-display font-extrabold text-6xl sm:text-7xl xl:text-[5.5rem] uppercase leading-[0.86] tracking-[0.015em] text-[#1F241F]">
+              INDÓMITO
+            </h1>
+            <p class="font-sans font-semibold text-sm sm:text-base uppercase tracking-[0.3em] text-[#1F241F] mt-3">
+              CASA DE MONTAÑA
+            </p>
+
+            <!-- Bajada concisa -->
+            <p class="font-sans font-normal text-base sm:text-[18px] leading-[1.68] text-[#1F241F] mt-7 sm:mt-9 max-w-lg">
+              Hostel boutique rodeado de lagos, montañas y bosques. Silencio nocturno, habitaciones con baño privado y desayuno casero a pasos de la playa del Lago Gutiérrez.
+            </p>
+          </div>
+
+          <!-- Acciones del Hero -->
+          <div class="mt-10 pt-8 border-t border-[#1F241F]/25 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-7">
+            <button
+              type="button"
+              onclick="showDemoAlert()"
+              class="rounded-none bg-[#1F241F] text-[#EDE4D8] font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.13em] px-7 py-4 border border-[#1F241F] hover:bg-transparent hover:text-[#1F241F] transition-colors text-center cursor-pointer"
+            >
+              CONSULTAR DISPONIBILIDAD
+            </button>
+            <a
+              href="#habitaciones"
+              class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.13em] text-[#1F241F] underline underline-offset-8 decoration-[#1F241F]/70 hover:decoration-[#1F241F] py-2 text-center sm:text-left transition-colors"
+            >
+              VER HABITACIONES ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Fotografía principal limpia (7 columnas en desktop, sin texto sobre la imagen) -->
+        <div class="lg:col-span-7 p-4 sm:p-6 lg:p-10 bg-[#EDE4D8] flex flex-col justify-between">
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[470px]">
+            <img
+              src="hero.jpg"
+              alt="Fachada principal de madera de Indómito Casa de Montaña en Villa Los Coihues, Bariloche"
+              class="w-full h-full object-cover object-center block"
+            />
+          </div>
+          <!-- Pie técnico fuera de la fotografía -->
+          <div class="pt-3.5 flex flex-wrap items-center justify-between gap-2 font-mono font-medium text-xs uppercase tracking-[0.11em] text-[#2C332C]">
+            <span>LÁMINA 01 — CASA PRINCIPAL · VILLA LOS COIHUES</span>
+            <span>41°10'S 71°24'O · SAN CARLOS DE BARILOCHE</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. FRANJA DE ESPECIFICACIONES (GRILLA 4 COLUMNAS CON SÍMBOLOS Y LÍNEAS DE 1PX) -->
+    <section aria-label="Especificaciones de la casa" class="bg-[#F7F3EC] border-b border-[#1F241F]/25">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y md:divide-y-0 lg:divide-x divide-[#1F241F]/25">
+
+        <!-- 01 -->
+        <div class="px-5 sm:px-6 lg:px-8 py-8 sm:py-10 md:border-b lg:border-b-0 md:border-r lg:border-r-0 border-[#1F241F]/25">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-[#1F241F]/25">
+            <div class="w-11 h-11 border border-[#1F241F]/30 bg-[#EDE4D8] flex items-center justify-center text-[#1F241F]">
+              <i data-lucide="coffee" class="w-5 h-5 stroke-[1.75]"></i>
+            </div>
+            <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F]">01</span>
+          </div>
+          <h3 class="font-mono font-semibold text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-snug mb-3">
+            01 / DESAYUNO HECHO EN EL MOMENTO
+          </h3>
+          <p class="font-sans text-[15px] leading-[1.65] text-[#2C332C]">
+            Pan casero, huevos revueltos, dulce de frambuesa, queso crema y frutas cada mañana.
+          </p>
+        </div>
+
+        <!-- 02 -->
+        <div class="px-5 sm:px-6 lg:px-8 py-8 sm:py-10 md:border-b lg:border-b-0 border-[#1F241F]/25">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-[#1F241F]/25">
+            <div class="w-11 h-11 border border-[#1F241F]/30 bg-[#EDE4D8] flex items-center justify-center text-[#1F241F]">
+              <i data-lucide="bath" class="w-5 h-5 stroke-[1.75]"></i>
+            </div>
+            <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F]">02</span>
+          </div>
+          <h3 class="font-mono font-semibold text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-snug mb-3">
+            02 / BAÑO PRIVADO EN TODAS LAS HABITACIONES
+          </h3>
+          <p class="font-sans text-[15px] leading-[1.65] text-[#2C332C]">
+            Cada cuarto cuenta con baño completo propio, más espacio asignado en alacena y heladera.
+          </p>
+        </div>
+
+        <!-- 03 -->
+        <div class="px-5 sm:px-6 lg:px-8 py-8 sm:py-10 md:border-r lg:border-r-0 border-[#1F241F]/25">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-[#1F241F]/25">
+            <div class="w-11 h-11 border border-[#1F241F]/30 bg-[#EDE4D8] flex items-center justify-center text-[#1F241F]">
+              <i data-lucide="waves" class="w-5 h-5 stroke-[1.75]"></i>
+            </div>
+            <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F]">03</span>
+          </div>
+          <h3 class="font-mono font-semibold text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-snug mb-3">
+            03 / A UN CRUCE DE CALLE DEL LAGO
+          </h3>
+          <p class="font-sans text-[15px] leading-[1.65] text-[#2C332C]">
+            Acceso directo a la playa del Lago Gutiérrez, vistas abiertas y almacenes cerca.
+          </p>
+        </div>
+
+        <!-- 04 -->
+        <div class="px-5 sm:px-6 lg:px-8 py-8 sm:py-10">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-[#1F241F]/25">
+            <div class="w-11 h-11 border border-[#1F241F]/30 bg-[#EDE4D8] flex items-center justify-center text-[#1F241F]">
+              <i data-lucide="moon" class="w-5 h-5 stroke-[1.75]"></i>
+            </div>
+            <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F]">04</span>
+          </div>
+          <h3 class="font-mono font-semibold text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-snug mb-3">
+            04 / DESCANSO Y BUENA ENERGÍA
+          </h3>
+          <p class="font-sans text-[15px] leading-[1.65] text-[#2C332C]">
+            Camas con cortinas de privacidad, horarios de descanso respetados y clima de casa de amigos.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. HABITACIONES Y ESPACIOS (CATÁLOGO ESTRUCTURADO CON GALERÍAS POR OPCIÓN Y MODAL) -->
+    <section id="habitaciones" class="bg-[#EDE4D8] border-b border-[#1F241F]/25 scroll-mt-20">
+      <!-- Encabezado de sección -->
+      <div class="border-b border-[#1F241F]/25">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-7">
+            <p class="font-mono font-semibold text-xs uppercase tracking-[0.14em] text-[#2C332C] mb-3">
+              CATÁLOGO DE ALOJAMIENTO · 01 — 05
+            </p>
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.5rem] uppercase leading-[0.9] tracking-[0.02em] text-[#1F241F]">
+              HABITACIONES Y ESPACIOS
+            </h2>
+          </div>
+          <div class="lg:col-span-5 lg:text-right">
+            <p class="font-mono font-medium text-xs sm:text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-relaxed">
+              RECORRÉ LAS FOTOS DE CADA OPCIÓN O HACÉ CLICK PARA ABRIR LA FICHA COMPLETA.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lista editorial de 5 filas divididas por líneas finas de 1px -->
+      <div class="divide-y divide-[#1F241F]/25">
+
+        <!-- ÍTEM 01: Habitación Privada "Bella Vista" -->
+        <article
+          class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 group hover:bg-[#F7F3EC]/50 transition-colors cursor-pointer"
+          onclick="openRoomModal('bella-vista')"
+          role="button"
+          tabindex="0"
+          onkeydown="handleCardKeydown(event, 'bella-vista')"
+          aria-label="Ver detalles de Habitación Privada Bella Vista"
+        >
+          <!-- Fotografía + tira de miniaturas -->
+          <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 lg:border-r border-[#1F241F]/25">
+            <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+              <img
+                id="card-main-bella-vista"
+                src="bella_vista.jpg"
+                alt="Habitación Privada Bella Vista con techo inclinado de madera y ventanales al bosque"
+                class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <!-- Tira de miniaturas -->
+            <div class="mt-2.5 grid grid-cols-4 gap-2" onclick="event.stopPropagation()">
+              <button type="button" onclick="selectCardPhoto('bella-vista', 0, this)" class="card-thumb-bella-vista border-2 border-[#1F241F] bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer">
+                <img src="bella_vista.jpg" alt="Bella Vista foto 1" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('bella-vista', 1, this)" class="card-thumb-bella-vista border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/bella_vista_2.jpg" alt="Bella Vista cama matrimonial y salida al balcón" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('bella-vista', 2, this)" class="card-thumb-bella-vista border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/bella_vista_3.jpg" alt="Bella Vista ángulo interior hacia el balcón" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('bella-vista', 3, this)" class="card-thumb-bella-vista border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/vista_balcon.jpg" alt="Vista desde el balcón hacia el Lago Gutiérrez" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+            </div>
+            <div class="pt-2.5 flex items-center justify-between font-mono font-medium text-[11px] uppercase tracking-[0.11em] text-[#2C332C]">
+              <span id="card-counter-bella-vista">FOTO 01 / 04</span>
+              <span>CLICK PARA ABRIR FICHA</span>
+            </div>
+          </div>
+
+          <!-- Ficha técnica -->
+          <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 pb-10 pt-2 lg:py-10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 mb-6 border-b border-[#1F241F]/25">
+                <span class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">
+                  PRIVADA · 2 PERSONAS · BAÑO PRIVADO
+                </span>
+                <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F] shrink-0">
+                  01
+                </span>
+              </div>
+
+              <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.94] tracking-[0.02em] text-[#1F241F] group-hover:underline underline-offset-4 decoration-2">
+                HABITACIÓN PRIVADA &ldquo;BELLA VISTA&rdquo;
+              </h3>
+
+              <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-5 max-w-xl">
+                Habitación privada con baño privado para 2 personas. Configurable con cama matrimonial o dos camas individuales.
+              </p>
+
+              <dl class="mt-7 grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+                <div class="py-3.5 pr-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">CONFIGURACIÓN</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Matrimonial o 2 individuales</dd>
+                </div>
+                <div class="py-3.5 pl-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">EQUIPAMIENTO</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Baño completo privado</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onclick="event.stopPropagation(); openRoomModal('bella-vista')"
+                class="rounded-none inline-flex items-center justify-center gap-2.5 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#D6C2AA] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-5 py-3.5 transition-colors cursor-pointer"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>VER MÁS INFO Y FOTOS</span>
+              </button>
+              <button
+                type="button"
+                onclick="event.stopPropagation(); showDemoAlert()"
+                class="rounded-none inline-flex items-center justify-center gap-3 border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 transition-colors cursor-pointer"
+              >
+                <span>CONSULTAR POR ESTA OPCIÓN →</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ÍTEM 02: Habitación Compartida "Catedral" -->
+        <article
+          class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 group hover:bg-[#F7F3EC]/50 transition-colors cursor-pointer"
+          onclick="openRoomModal('catedral')"
+          role="button"
+          tabindex="0"
+          onkeydown="handleCardKeydown(event, 'catedral')"
+          aria-label="Ver detalles de Habitación Compartida Catedral"
+        >
+          <!-- Fotografía + tira de miniaturas -->
+          <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 lg:border-r border-[#1F241F]/25">
+            <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+              <img
+                id="card-main-catedral"
+                src="catedral.jpg"
+                alt="Habitación Compartida Catedral con camas de madera, luces individuales y cortinas de privacidad"
+                class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <div class="mt-2.5 grid grid-cols-3 gap-2" onclick="event.stopPropagation()">
+              <button type="button" onclick="selectCardPhoto('catedral', 0, this)" class="card-thumb-catedral border-2 border-[#1F241F] bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer">
+                <img src="catedral.jpg" alt="Catedral camas de madera y luz individual" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('catedral', 1, this)" class="card-thumb-catedral border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/catedral_2.jpg" alt="Catedral detalle de cortinas de privacidad y repisas" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('catedral', 2, this)" class="card-thumb-catedral border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/fachada_montana.jpg" alt="Casa principal rodeada de montaña" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+            </div>
+            <div class="pt-2.5 flex items-center justify-between font-mono font-medium text-[11px] uppercase tracking-[0.11em] text-[#2C332C]">
+              <span id="card-counter-catedral">FOTO 01 / 03</span>
+              <span>CLICK PARA ABRIR FICHA</span>
+            </div>
+          </div>
+
+          <!-- Ficha técnica -->
+          <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 pb-10 pt-2 lg:py-10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 mb-6 border-b border-[#1F241F]/25">
+                <span class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">
+                  COMPARTIDA · 6 CAMAS INDIVIDUALES · BAÑO PRIVADO
+                </span>
+                <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F] shrink-0">
+                  02
+                </span>
+              </div>
+
+              <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.94] tracking-[0.02em] text-[#1F241F] group-hover:underline underline-offset-4 decoration-2">
+                HABITACIÓN COMPARTIDA &ldquo;CATEDRAL&rdquo;
+              </h3>
+
+              <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-5 max-w-xl">
+                Habitación luminosa de 6 camas individuales con cortinas de privacidad y baño privado equipado.
+              </p>
+
+              <dl class="mt-7 grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+                <div class="py-3.5 pr-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">CAPACIDAD</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">6 camas individuales</dd>
+                </div>
+                <div class="py-3.5 pl-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">PRIVACIDAD</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Cortinas y luz individual</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onclick="event.stopPropagation(); openRoomModal('catedral')"
+                class="rounded-none inline-flex items-center justify-center gap-2.5 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#D6C2AA] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-5 py-3.5 transition-colors cursor-pointer"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>VER MÁS INFO Y FOTOS</span>
+              </button>
+              <button
+                type="button"
+                onclick="event.stopPropagation(); showDemoAlert()"
+                class="rounded-none inline-flex items-center justify-center gap-3 border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 transition-colors cursor-pointer"
+              >
+                <span>CONSULTAR POR ESTA OPCIÓN →</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ÍTEM 03: C4 Compartida de 6 — Ala Este -->
+        <article
+          class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 group hover:bg-[#F7F3EC]/50 transition-colors cursor-pointer"
+          onclick="openRoomModal('c4-ala-este')"
+          role="button"
+          tabindex="0"
+          onkeydown="handleCardKeydown(event, 'c4-ala-este')"
+          aria-label="Ver detalles de C4 Compartida de 6 Ala Este"
+        >
+          <!-- Fotografía + tira de miniaturas -->
+          <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 lg:border-r border-[#1F241F]/25">
+            <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+              <img
+                id="card-main-c4-ala-este"
+                src="c4_ala_este.jpg"
+                alt="Habitación C4 Compartida de 6 en el Ala Este con cortinas, lockers de madera y baño privado"
+                class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <div class="mt-2.5 grid grid-cols-4 gap-2" onclick="event.stopPropagation()">
+              <button type="button" onclick="selectCardPhoto('c4-ala-este', 0, this)" class="card-thumb-c4-ala-este border-2 border-[#1F241F] bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer">
+                <img src="c4_ala_este.jpg" alt="C4 Ala Este interior y lockers" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('c4-ala-este', 1, this)" class="card-thumb-c4-ala-este border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/catedral_2.jpg" alt="Detalle de camas de madera con cortinas" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('c4-ala-este', 2, this)" class="card-thumb-c4-ala-este border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/ala_este_rosales.jpg" alt="Frente del Ala Este con deck y rosales blancos" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('c4-ala-este', 3, this)" class="card-thumb-c4-ala-este border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/ala_este_ext.jpg" alt="Exterior del Ala Este rodeado de pinos" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+            </div>
+            <div class="pt-2.5 flex items-center justify-between font-mono font-medium text-[11px] uppercase tracking-[0.11em] text-[#2C332C]">
+              <span id="card-counter-c4-ala-este">FOTO 01 / 04</span>
+              <span>CLICK PARA ABRIR FICHA</span>
+            </div>
+          </div>
+
+          <!-- Ficha técnica -->
+          <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 pb-10 pt-2 lg:py-10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 mb-6 border-b border-[#1F241F]/25">
+                <span class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">
+                  COMPARTIDA · 6 CAMAS · BAÑO PRIVADO · ALA ESTE
+                </span>
+                <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F] shrink-0">
+                  03
+                </span>
+              </div>
+
+              <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.94] tracking-[0.02em] text-[#1F241F] group-hover:underline underline-offset-4 decoration-2">
+                C4 COMPARTIDA DE 6 — ALA ESTE
+              </h3>
+
+              <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-5 max-w-xl">
+                Habitación compartida de 6 plazas con baño privado en el Ala Este de la casa.
+              </p>
+
+              <dl class="mt-7 grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+                <div class="py-3.5 pr-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">SECTOR</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Ala Este de la casa</dd>
+                </div>
+                <div class="py-3.5 pl-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">SERVICIOS</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">6 plazas · Baño propio</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onclick="event.stopPropagation(); openRoomModal('c4-ala-este')"
+                class="rounded-none inline-flex items-center justify-center gap-2.5 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#D6C2AA] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-5 py-3.5 transition-colors cursor-pointer"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>VER MÁS INFO Y FOTOS</span>
+              </button>
+              <button
+                type="button"
+                onclick="event.stopPropagation(); showDemoAlert()"
+                class="rounded-none inline-flex items-center justify-center gap-3 border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 transition-colors cursor-pointer"
+              >
+                <span>CONSULTAR POR ESTA OPCIÓN →</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ÍTEM 04: Cuarto Ventana -->
+        <article
+          class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 group hover:bg-[#F7F3EC]/50 transition-colors cursor-pointer"
+          onclick="openRoomModal('cuarto-ventana')"
+          role="button"
+          tabindex="0"
+          onkeydown="handleCardKeydown(event, 'cuarto-ventana')"
+          aria-label="Ver detalles de Cuarto Ventana"
+        >
+          <!-- Fotografía + tira de miniaturas -->
+          <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 lg:border-r border-[#1F241F]/25">
+            <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+              <img
+                id="card-main-cuarto-ventana"
+                src="cuarto_ventana.jpg"
+                alt="Cuarto Ventana para 4 personas con vista directa al Lago Gutiérrez y las montañas"
+                class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <div class="mt-2.5 grid grid-cols-4 gap-2" onclick="event.stopPropagation()">
+              <button type="button" onclick="selectCardPhoto('cuarto-ventana', 0, this)" class="card-thumb-cuarto-ventana border-2 border-[#1F241F] bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer">
+                <img src="cuarto_ventana.jpg" alt="Cuarto Ventana interior con vista al lago" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('cuarto-ventana', 1, this)" class="card-thumb-cuarto-ventana border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/lago_nieve.jpg" alt="Vista de invierno al Lago Gutiérrez y cumbres nevadas" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('cuarto-ventana', 2, this)" class="card-thumb-cuarto-ventana border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/jardin_lago.jpg" alt="Vista de verano al jardín y el lago" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+              <button type="button" onclick="selectCardPhoto('cuarto-ventana', 3, this)" class="card-thumb-cuarto-ventana border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                <img src="fotos/vista_balcon.jpg" alt="Balcón abierto hacia el Lago Gutiérrez" class="w-full h-full object-cover block" loading="lazy" />
+              </button>
+            </div>
+            <div class="pt-2.5 flex items-center justify-between font-mono font-medium text-[11px] uppercase tracking-[0.11em] text-[#2C332C]">
+              <span id="card-counter-cuarto-ventana">FOTO 01 / 04</span>
+              <span>CLICK PARA ABRIR FICHA</span>
+            </div>
+          </div>
+
+          <!-- Ficha técnica -->
+          <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 pb-10 pt-2 lg:py-10 flex flex-col justify-between">
+            <div>
+              <div class="flex items-baseline justify-between gap-4 pb-4 mb-6 border-b border-[#1F241F]/25">
+                <span class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">
+                  COMPARTIDA · 4 CAMAS · BAÑO PRIVADO
+                </span>
+                <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F] shrink-0">
+                  04
+                </span>
+              </div>
+
+              <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.94] tracking-[0.02em] text-[#1F241F] group-hover:underline underline-offset-4 decoration-2">
+                CUARTO VENTANA
+              </h3>
+
+              <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-5 max-w-xl">
+                Habitación compartida de 4 camas con baño privado, cómoda y silenciosa.
+              </p>
+
+              <dl class="mt-7 grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+                <div class="py-3.5 pr-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">CAPACIDAD</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">4 camas en casa principal</dd>
+                </div>
+                <div class="py-3.5 pl-4">
+                  <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">ATMÓSFERA</dt>
+                  <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Silenciosa · Baño privado</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onclick="event.stopPropagation(); openRoomModal('cuarto-ventana')"
+                class="rounded-none inline-flex items-center justify-center gap-2.5 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#D6C2AA] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-5 py-3.5 transition-colors cursor-pointer"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>VER MÁS INFO Y FOTOS</span>
+              </button>
+              <button
+                type="button"
+                onclick="event.stopPropagation(); showDemoAlert()"
+                class="rounded-none inline-flex items-center justify-center gap-3 border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 transition-colors cursor-pointer"
+              >
+                <span>CONSULTAR POR ESTA OPCIÓN →</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ÍTEM 05: La Casa — Cocina y Espacios Comunes -->
+        <article
+          id="la-casa"
+          class="bg-[#F7F3EC] scroll-mt-20 group hover:bg-[#EDE4D8]/60 transition-colors cursor-pointer"
+          onclick="openRoomModal('la-casa')"
+          role="button"
+          tabindex="0"
+          onkeydown="handleCardKeydown(event, 'la-casa')"
+          aria-label="Ver detalles de La Casa, Cocina y Espacios Comunes"
+        >
+          <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12">
+            <!-- Fotografía + tira de miniaturas -->
+            <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 lg:border-r border-[#1F241F]/25">
+              <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+                <img
+                  id="card-main-la-casa"
+                  src="la_casa.jpg"
+                  alt="Cocina compartida completa de Indómito Casa de Montaña con alacenas asignadas por habitación"
+                  class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                  loading="lazy"
+                />
+              </div>
+              <div class="mt-2.5 grid grid-cols-6 gap-1.5" onclick="event.stopPropagation()">
+                <button type="button" onclick="selectCardPhoto('la-casa', 0, this)" class="card-thumb-la-casa border-2 border-[#1F241F] bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer">
+                  <img src="la_casa.jpg" alt="Cocina compartida completa" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+                <button type="button" onclick="selectCardPhoto('la-casa', 1, this)" class="card-thumb-la-casa border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                  <img src="fotos/comedor.jpg" alt="Comedor luminoso de madera" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+                <button type="button" onclick="selectCardPhoto('la-casa', 2, this)" class="card-thumb-la-casa border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                  <img src="fotos/living_hamacas.jpg" alt="Salón con hogar de piedra y hamacas" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+                <button type="button" onclick="selectCardPhoto('la-casa', 3, this)" class="card-thumb-la-casa border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                  <img src="fotos/living_guitarra.jpg" alt="Living con sillones, guitarra y vista al jardín" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+                <button type="button" onclick="selectCardPhoto('la-casa', 4, this)" class="card-thumb-la-casa border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                  <img src="fotos/hogar_fuego.jpg" alt="Hogar a leña encendido" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+                <button type="button" onclick="selectCardPhoto('la-casa', 5, this)" class="card-thumb-la-casa border border-[#1F241F]/30 opacity-75 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">
+                  <img src="fotos/invierno_ventana.jpg" alt="Vista nevada desde la ventana de la cocina" class="w-full h-full object-cover block" loading="lazy" />
+                </button>
+              </div>
+              <div class="pt-2.5 flex items-center justify-between font-mono font-medium text-[11px] uppercase tracking-[0.11em] text-[#2C332C]">
+                <span id="card-counter-la-casa">FOTO 01 / 06</span>
+                <span>CLICK PARA ABRIR FICHA</span>
+              </div>
+            </div>
+
+            <!-- Ficha técnica -->
+            <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 pb-10 pt-2 lg:py-10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-baseline justify-between gap-4 pb-4 mb-6 border-b border-[#1F241F]/25">
+                  <span class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">
+                    ESPACIO COMÚN · COCINA COMPLETA
+                  </span>
+                  <span class="font-display font-extrabold text-3xl leading-none text-[#1F241F] shrink-0">
+                    05
+                  </span>
+                </div>
+
+                <h3 class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.94] tracking-[0.02em] text-[#1F241F] group-hover:underline underline-offset-4 decoration-2">
+                  LA CASA — COCINA Y ESPACIOS COMUNES
+                </h3>
+
+                <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-5 max-w-xl">
+                  Cocina compartida súper completa para que puedas utilizar con total comodidad, con espacio propio de alacena y heladera asignado por habitación.
+                </p>
+
+                <dl class="mt-7 grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+                  <div class="py-3.5 pr-4">
+                    <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">ORGANIZACIÓN</dt>
+                    <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Alacena y heladera por cuarto</dd>
+                  </div>
+                  <div class="py-3.5 pl-4">
+                    <dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">MAÑANAS</dt>
+                    <dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">Desayuno casero al momento</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                <button
+                  type="button"
+                  onclick="event.stopPropagation(); openRoomModal('la-casa')"
+                  class="rounded-none inline-flex items-center justify-center gap-2.5 border border-[#1F241F] bg-[#EDE4D8] text-[#1F241F] hover:bg-[#D6C2AA] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-5 py-3.5 transition-colors cursor-pointer"
+                >
+                  <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                  <span>VER MÁS INFO Y FOTOS</span>
+                </button>
+                <button
+                  type="button"
+                  onclick="event.stopPropagation(); showDemoAlert()"
+                  class="rounded-none inline-flex items-center justify-center gap-3 border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 transition-colors cursor-pointer"
+                >
+                  <span>CONSULTAR POR ESTA OPCIÓN →</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4B. ARCHIVO FOTOGRÁFICO EDITORIAL — EL LUGAR EN TODAS LAS ESTACIONES -->
+    <section id="el-lugar" class="bg-[#EDE4D8] border-b border-[#1F241F]/25 scroll-mt-20">
+      <!-- Encabezado -->
+      <div class="border-b border-[#1F241F]/25">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-7">
+            <p class="font-mono font-semibold text-xs uppercase tracking-[0.14em] text-[#2C332C] mb-3">
+              ARCHIVO FOTOGRÁFICO · CUATRO ESTACIONES EN LA CASA
+            </p>
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.5rem] uppercase leading-[0.9] tracking-[0.02em] text-[#1F241F]">
+              EL LUGAR Y SU ENTORNO
+            </h2>
+          </div>
+          <div class="lg:col-span-5 lg:text-right">
+            <p class="font-mono font-medium text-xs sm:text-[13px] uppercase tracking-[0.1em] text-[#1F241F] leading-relaxed">
+              HOGAR A LEÑA, JARDÍN, LAGO GUTIÉRREZ Y VIDA DE MONTAÑA. CLICK EN CUALQUIER LÁMINA PARA AMPLIAR.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lámina panorámica de apertura -->
+      <div class="border-b border-[#1F241F]/25">
+        <div class="max-w-[1440px] mx-auto p-4 sm:p-6 lg:p-10">
+          <figure
+            onclick="openLightbox(0)"
+            role="button"
+            tabindex="0"
+            onkeydown="handleLightboxKeydown(event, 0)"
+            class="group cursor-pointer"
+          >
+            <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[16/9] sm:aspect-[21/9]">
+              <img
+                src="fotos/casa_panoramica.jpg"
+                alt="Panorámica de Indómito Casa de Montaña y su jardín al atardecer"
+                class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.015]"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="pt-3 flex flex-wrap items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.11em] text-[#1F241F]">
+              <span>01 / PANORÁMICA GENERAL — CASA PRINCIPAL Y JARDÍN AL ATARDECER</span>
+              <span class="text-[#2C332C] group-hover:underline underline-offset-4">AMPLIAR +</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Grilla arquitectónica de 9 láminas (3 columnas x 3 filas, separadas solo por bordes de 1px) -->
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-l-0 border-r-0">
+
+        <!-- Lámina 02 -->
+        <figure
+          onclick="openLightbox(1)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 1)"
+          class="p-4 sm:p-6 border-b sm:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/living_hamacas.jpg" alt="Salón principal con hogar de piedra, vigas de madera y hamacas colgantes" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>02 / SALÓN PRINCIPAL Y HAMACAS</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 03 -->
+        <figure
+          onclick="openLightbox(2)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 2)"
+          class="p-4 sm:p-6 border-b lg:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/lago_nieve.jpg" alt="Vista del Lago Gutiérrez y cerros nevados desde el balcón" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>03 / LAGO GUTIÉRREZ EN INVIERNO</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 04 -->
+        <figure
+          onclick="openLightbox(3)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 3)"
+          class="p-4 sm:p-6 border-b sm:border-r lg:border-r-0 border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/comedor.jpg" alt="Comedor luminoso de madera con ventanales hacia el jardín" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>04 / COMEDOR DE DESAYUNOS</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 05 -->
+        <figure
+          onclick="openLightbox(4)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 4)"
+          class="p-4 sm:p-6 border-b lg:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/hogar_fuego.jpg" alt="Hogar a leña encendido en la casa de montaña" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>05 / HOGAR A LEÑA AL ATARDECER</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 06 -->
+        <figure
+          onclick="openLightbox(5)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 5)"
+          class="p-4 sm:p-6 border-b sm:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/jardin_lago.jpg" alt="Jardín verde con kayak rojo mirando al Lago Gutiérrez y montañas" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>06 / JARDÍN DE VERANO Y LAGO</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 07 -->
+        <figure
+          onclick="openLightbox(6)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 6)"
+          class="p-4 sm:p-6 border-b border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/living_guitarra.jpg" alt="Rincón de sillones, guitarra y ventanal hacia los árboles" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>07 / LIVING, LIBROS Y GUITARRA</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 08 -->
+        <figure
+          onclick="openLightbox(7)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 7)"
+          class="p-4 sm:p-6 border-b lg:border-b-0 sm:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/ala_este_rosales.jpg" alt="Ala Este de madera rodeada de rosales blancos en verano" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>08 / ALA ESTE Y ROSALES</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 09 -->
+        <figure
+          onclick="openLightbox(8)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 8)"
+          class="p-4 sm:p-6 border-b sm:border-b-0 lg:border-r border-[#1F241F]/25 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/invierno_ventana.jpg" alt="Vista nevada de la montaña desde la ventana de la cocina" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>09 / NIEVE DESDE LA COCINA</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+        <!-- Lámina 10 -->
+        <figure
+          onclick="openLightbox(9)"
+          role="button"
+          tabindex="0"
+          onkeydown="handleLightboxKeydown(event, 9)"
+          class="p-4 sm:p-6 group cursor-pointer hover:bg-[#F7F3EC]/60 transition-colors"
+        >
+          <div class="border border-[#1F241F]/30 bg-[#D6C2AA] overflow-hidden aspect-[4/3]">
+            <img src="fotos/entrada_casa.jpg" alt="Entrada de madera de Indómito Casa de Montaña" class="w-full h-full object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]" loading="lazy" />
+          </div>
+          <figcaption class="pt-3 flex items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.1em] text-[#1F241F]">
+            <span>10 / ENTRADA DE LA CASA</span>
+            <span class="text-[#2C332C] shrink-0">+</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- 5. RESEÑAS REALES (SECCIÓN OSCURA EN #1F241F CON TEXTO EN #EDE4D8 Y ESTRELLAS) -->
+    <section id="resenas" class="bg-[#1F241F] text-[#EDE4D8] border-b border-[#EDE4D8]/25 scroll-mt-20">
+      <!-- Encabezado en grilla -->
+      <div class="border-b border-[#EDE4D8]/25">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-7">
+            <p class="font-mono font-semibold text-xs uppercase tracking-[0.15em] text-[#D6C2AA] mb-3">
+              EXPERIENCIAS VERIFICADAS · GOOGLE
+            </p>
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.5rem] uppercase leading-[0.9] tracking-[0.02em] text-[#F7F3EC]">
+              LO QUE DICEN QUIENES SE HOSPEDARON
+            </h2>
+          </div>
+          <div class="lg:col-span-5 lg:text-right">
+            <p class="font-mono font-semibold text-sm uppercase tracking-[0.14em] text-[#F7F3EC]">
+              4.7 / 5 — 243 RESEÑAS EN GOOGLE
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 columnas editoriales divididas por líneas verticales finas -->
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-[#EDE4D8]/25">
+
+        <!-- Reseña 01 -->
+        <article class="px-5 sm:px-6 lg:px-10 py-10 sm:py-12 flex flex-col justify-between gap-8">
+          <div>
+            <div class="flex items-center justify-between pb-4 mb-6 border-b border-[#EDE4D8]/25 font-mono font-semibold text-xs uppercase tracking-[0.13em] text-[#D6C2AA]">
+              <span>01 / RESEÑA</span>
+              <span>5/5 · LOCAL GUIDE</span>
+            </div>
+            <blockquote class="font-sans text-base leading-[1.74] text-[#F7F3EC]">
+              &ldquo;Pasé mi estadía en la casa principal, en habitación compartida de 4. Todo estuvo impecable y súper amoroso. Es como pasar unos días en la casa de unos amigos. Cada habitación tiene su baño completo, y espacio de alacena y heladera. La vista al lago es preciosa. De noche el silencio es reparador. El desayuno lo preparan en el momento para cada huésped con pan casero, huevos revueltos, dulce de frambuesa, queso crema y frutas. Está a un cruce de calle de la playa del lago. Inmejorable.&rdquo;
+            </blockquote>
+          </div>
+          <footer class="pt-5 border-t border-[#EDE4D8]/25 flex items-end justify-between gap-4">
+            <div>
+              <p class="font-sans font-semibold text-[15px] text-[#F7F3EC]">
+                Florencia Acher Lanzillotta
+              </p>
+              <p class="font-mono font-medium text-xs uppercase tracking-[0.12em] text-[#D6C2AA] mt-1">
+                5/5 · LOCAL GUIDE
+              </p>
+            </div>
+            <div class="flex items-center gap-1 shrink-0" aria-label="Calificación 5 de 5 estrellas">
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Reseña 02 -->
+        <article class="px-5 sm:px-6 lg:px-10 py-10 sm:py-12 flex flex-col justify-between gap-8">
+          <div>
+            <div class="flex items-center justify-between pb-4 mb-6 border-b border-[#EDE4D8]/25 font-mono font-semibold text-xs uppercase tracking-[0.13em] text-[#D6C2AA]">
+              <span>02 / RESEÑA</span>
+              <span>5/5 · LOCAL GUIDE</span>
+            </div>
+            <blockquote class="font-sans text-base leading-[1.74] text-[#F7F3EC]">
+              &ldquo;Es un espacio tranquilo, pero al mismo tiempo con una energía dinámica que lo hace especial. Las habitaciones compartidas son cómodas y silenciosas, con camas con cortinas para más privacidad. Los baños en cada habitación están bien equipados, y todo se mantiene impecable. El staff es cálido, con muy buena onda, y se respetan los horarios de descanso. El lago Gutiérrez está a dos pasos, con vistas increíbles, y hay almacenes cerca. Ideal para quienes viajan solos, buscando tanto tranquilidad como espacios para compartir.&rdquo;
+            </blockquote>
+          </div>
+          <footer class="pt-5 border-t border-[#EDE4D8]/25 flex items-end justify-between gap-4">
+            <div>
+              <p class="font-sans font-semibold text-[15px] text-[#F7F3EC]">
+                Tomás Cristino
+              </p>
+              <p class="font-mono font-medium text-xs uppercase tracking-[0.12em] text-[#D6C2AA] mt-1">
+                5/5 · LOCAL GUIDE
+              </p>
+            </div>
+            <div class="flex items-center gap-1 shrink-0" aria-label="Calificación 5 de 5 estrellas">
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Reseña 03 -->
+        <article class="px-5 sm:px-6 lg:px-10 py-10 sm:py-12 flex flex-col justify-between gap-8">
+          <div>
+            <div class="flex items-center justify-between pb-4 mb-6 border-b border-[#EDE4D8]/25 font-mono font-semibold text-xs uppercase tracking-[0.13em] text-[#D6C2AA]">
+              <span>03 / RESEÑA</span>
+              <span>5/5 · LOCAL GUIDE</span>
+            </div>
+            <blockquote class="font-sans text-base leading-[1.74] text-[#F7F3EC]">
+              &ldquo;Excelente Hostel. Las chicas y chicos que lo atienden son súper amables y cálidos. El lugar muy cuidado y limpio. La ubicación privilegiada. Sin dudas volveré.&rdquo;
+            </blockquote>
+          </div>
+          <footer class="pt-5 border-t border-[#EDE4D8]/25 flex items-end justify-between gap-4">
+            <div>
+              <p class="font-sans font-semibold text-[15px] text-[#F7F3EC]">
+                Gabriel Pindek
+              </p>
+              <p class="font-mono font-medium text-xs uppercase tracking-[0.12em] text-[#D6C2AA] mt-1">
+                5/5 · LOCAL GUIDE
+              </p>
+            </div>
+            <div class="flex items-center gap-1 shrink-0" aria-label="Calificación 5 de 5 estrellas">
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+
+      <!-- Franja inferior de calificación general con estrellas -->
+      <div class="border-t border-[#EDE4D8]/25">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <div class="flex items-center gap-1" aria-label="Promedio 4.7 de 5 estrellas en Google">
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-[#D6C2AA] text-[#D6C2AA]"></i>
+            </div>
+            <span class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.14em] text-[#F7F3EC]">
+              4.7 / 5 PROMEDIO GENERAL EN GOOGLE
+            </span>
+          </div>
+          <span class="font-mono font-medium text-xs uppercase tracking-[0.14em] text-[#D6C2AA]">
+            BASADO EN 243 RESEÑAS REALES DE HUÉSPEDES
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. UBICACIÓN Y CIERRE (BLOQUE KRAFT #D6C2AA EN 2 COLUMNAS) -->
+    <section id="ubicacion" class="bg-[#D6C2AA] text-[#1F241F] scroll-mt-20">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Columna izquierda: información y CTA -->
+        <div class="lg:col-span-6 px-4 sm:px-6 lg:px-10 py-12 sm:py-16 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#1F241F]/25">
+          <div>
+            <p class="font-mono font-semibold text-xs uppercase tracking-[0.14em] text-[#2C332C] pb-4 mb-6 border-b border-[#1F241F]/25">
+              UBICACIÓN Y ENTORNO · PATAGONIA ARGENTINA
+            </p>
+
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl uppercase leading-[0.92] tracking-[0.02em] text-[#1F241F]">
+              VILLA LOS COIHUES · LAGO GUTIÉRREZ, BARILOCHE
+            </h2>
+
+            <p class="font-sans text-base sm:text-[17px] leading-[1.68] text-[#1F241F] mt-6 max-w-xl">
+              A un cruce de calle de la playa del Lago Gutiérrez, rodeado de bosques nativos y montaña. Con salida directa a senderos de trekking, vistas abiertas al lago y almacenes locales a pocos metros para moverte a pie sin apuros.
+            </p>
+
+            <!-- Datos técnicos de entorno -->
+            <dl class="mt-8 border-t border-[#1F241F]/25 divide-y divide-[#1F241F]/25">
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <dt class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">PLAYA DEL LAGO</dt>
+                <dd class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.08em] text-[#1F241F] text-right">A UN CRUCE DE CALLE</dd>
+              </div>
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <dt class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">ENTORNO INMEDIATO</dt>
+                <dd class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.08em] text-[#1F241F] text-right">SENDEROS Y ALMACENES LOCALES</dd>
+              </div>
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <dt class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#2C332C]">LOCALIDAD</dt>
+                <dd class="font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.08em] text-[#1F241F] text-right">VILLA LOS COIHUES, BARILOCHE</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="mt-10">
+            <button
+              type="button"
+              onclick="showDemoAlert()"
+              class="rounded-none w-full sm:w-auto bg-[#1F241F] text-[#EDE4D8] font-mono font-semibold text-xs sm:text-[13px] uppercase tracking-[0.14em] px-8 py-4 border border-[#1F241F] hover:bg-transparent hover:text-[#1F241F] transition-colors cursor-pointer"
+            >
+              CONSULTAR DISPONIBILIDAD
+            </button>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Mapa embebido limpio (esquinas rectas) -->
+        <div class="lg:col-span-6 p-4 sm:p-6 lg:p-10 flex flex-col justify-between">
+          <div class="w-full h-[360px] sm:h-[420px] lg:h-full lg:min-h-[440px] border border-[#1F241F]/30 bg-[#EDE4D8] overflow-hidden">
+            <iframe
+              title="Mapa de ubicación de Indómito Casa de Montaña en Villa Los Coihues, Lago Gutiérrez, Bariloche"
+              src="https://maps.google.com/maps?q=Indomito%20Casa%20de%20Monta%C3%B1a%2C%20Villa%20Los%20Coihues%2C%20San%20Carlos%20de%20Bariloche&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0 editorial-map block"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="pt-3.5 flex flex-wrap items-center justify-between gap-2 font-mono font-semibold text-xs uppercase tracking-[0.11em] text-[#1F241F]">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              VILLA LOS COIHUES · RÍO NEGRO
+            </span>
+            <span>LAGO GUTIÉRREZ · BARILOCHE</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER MINIMALISTA -->
+  <footer class="bg-[#1F241F] text-[#EDE4D8] border-t border-[#EDE4D8]/25">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p class="font-display font-bold text-xl sm:text-2xl uppercase tracking-[0.06em] text-[#F7F3EC]">
+        INDÓMITO — CASA DE MONTAÑA · BARILOCHE
+      </p>
+      <p class="font-mono font-medium text-xs text-[#EDE4D8] tracking-[0.04em]">
+        Prototipo web desarrollado por <a href="https://github.com/Nehuen627" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 font-semibold text-[#F7F3EC] hover:text-[#D6C2AA] transition-colors">Nehuen</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL ARQUITECTÓNICO DE FICHA COMPLETA CON GALERÍA POR HABITACIÓN / ESPACIO -->
+  <div
+    id="room-modal"
+    class="fixed inset-0 z-50 hidden bg-[#1F241F]/85 p-3 sm:p-6 lg:p-10 items-center justify-center overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-room-title"
+    onclick="handleModalBackdropClick(event)"
+  >
+    <div
+      id="room-modal-panel"
+      class="bg-[#F7F3EC] text-[#1F241F] border border-[#1F241F] w-full max-w-5xl max-h-[92vh] overflow-y-auto my-auto"
+    >
+      <!-- Barra superior del modal -->
+      <div class="sticky top-0 z-10 bg-[#EDE4D8] border-b border-[#1F241F]/25 px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <span id="modal-room-number" class="font-display font-extrabold text-2xl leading-none text-[#1F241F] shrink-0">01</span>
+          <span class="text-[#1F241F]/30">/</span>
+          <span id="modal-room-meta" class="font-mono font-semibold text-xs uppercase tracking-[0.12em] text-[#1F241F] truncate">
+            PRIVADA · 2 PERSONAS · BAÑO PRIVADO
+          </span>
+        </div>
+        <button
+          type="button"
+          id="modal-close-btn"
+          onclick="closeRoomModal()"
+          aria-label="Cerrar ficha de habitación"
+          class="rounded-none shrink-0 inline-flex items-center gap-2 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-3.5 py-2 transition-colors cursor-pointer"
+        >
+          <span>CERRAR</span>
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Cuerpo del modal en 2 columnas -->
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- Columna galería + controles + datos clave -->
+        <div class="lg:col-span-6 p-5 sm:p-8 lg:border-r border-[#1F241F]/25 bg-[#EDE4D8]/50 flex flex-col justify-between gap-6">
+          <div>
+            <!-- Foto principal del modal -->
+            <div class="border border-[#1F241F]/30 bg-[#1F241F]/10 overflow-hidden aspect-[4/3]">
+              <img
+                id="modal-room-image"
+                src=""
+                alt=""
+                class="w-full h-full object-cover object-center block"
+              />
+            </div>
+
+            <!-- Barra de navegación de galería (fuera de la foto) -->
+            <div class="grid grid-cols-12 border-l border-r border-b border-[#1F241F]/30 bg-[#F7F3EC]">
+              <button
+                type="button"
+                onclick="stepModalPhoto(-1)"
+                aria-label="Foto anterior"
+                class="col-span-3 py-2.5 px-2 font-mono font-semibold text-[11px] uppercase tracking-[0.1em] text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] border-r border-[#1F241F]/25 transition-colors cursor-pointer"
+              >
+                ← ANT.
+              </button>
+              <div class="col-span-6 py-2.5 px-3 flex items-center justify-center text-center font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#1F241F]">
+                <span id="modal-photo-counter">01 / 04</span>
+              </div>
+              <button
+                type="button"
+                onclick="stepModalPhoto(1)"
+                aria-label="Foto siguiente"
+                class="col-span-3 py-2.5 px-2 font-mono font-semibold text-[11px] uppercase tracking-[0.1em] text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] border-l border-[#1F241F]/25 transition-colors cursor-pointer"
+              >
+                SIG. →
+              </button>
+            </div>
+
+            <!-- Pie técnico de la foto actual -->
+            <p id="modal-room-caption" class="font-mono font-medium text-xs uppercase tracking-[0.09em] text-[#2C332C] mt-3">
+              INDÓMITO CASA DE MONTAÑA
+            </p>
+
+            <!-- Tira de miniaturas dentro del modal -->
+            <div id="modal-room-thumbs" class="mt-3 grid grid-cols-4 gap-2">
+              <!-- Dinámico -->
+            </div>
+          </div>
+
+          <dl id="modal-room-specs" class="grid grid-cols-2 border-t border-b border-[#1F241F]/25 divide-x divide-[#1F241F]/25">
+            <!-- Dinámico -->
+          </dl>
+        </div>
+
+        <!-- Columna descripción + lista de comodidades + CTA -->
+        <div class="lg:col-span-6 p-5 sm:p-8 flex flex-col justify-between gap-8">
+          <div>
+            <h3
+              id="modal-room-title"
+              class="font-display font-extrabold text-3xl sm:text-4xl uppercase leading-[0.92] tracking-[0.02em] text-[#1F241F]"
+            >
+              HABITACIÓN
+            </h3>
+
+            <p id="modal-room-description" class="font-sans text-base leading-[1.7] text-[#1F241F] mt-5">
+              Descripción completa.
+            </p>
+
+            <div class="mt-7 pt-6 border-t border-[#1F241F]/25">
+              <p class="font-mono font-semibold text-xs uppercase tracking-[0.14em] text-[#2C332C] mb-4">
+                DETALLES E INSTALACIONES INCLUIDAS
+              </p>
+              <ul id="modal-room-features" class="divide-y divide-[#1F241F]/15 border-t border-b border-[#1F241F]/15">
+                <!-- Dinámico -->
+              </ul>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+            <button
+              type="button"
+              onclick="showDemoAlert()"
+              class="rounded-none flex-1 bg-[#1F241F] text-[#EDE4D8] border border-[#1F241F] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.14em] px-6 py-4 transition-colors text-center cursor-pointer"
+            >
+              CONSULTAR DISPONIBILIDAD →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX ARQUITECTÓNICO PARA EL ARCHIVO FOTOGRÁFICO -->
+  <div
+    id="archive-lightbox"
+    class="fixed inset-0 z-50 hidden bg-[#1F241F]/90 p-3 sm:p-6 lg:p-10 items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    onclick="handleLightboxBackdropClick(event)"
+  >
+    <div class="bg-[#F7F3EC] text-[#1F241F] border border-[#1F241F] w-full max-w-5xl flex flex-col max-h-[92vh]">
+      <!-- Barra superior -->
+      <div class="bg-[#EDE4D8] border-b border-[#1F241F]/25 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+        <span id="lightbox-counter" class="font-mono font-semibold text-xs uppercase tracking-[0.14em] text-[#1F241F]">
+          ARCHIVO · 01 / 10
+        </span>
+        <button
+          type="button"
+          id="lightbox-close-btn"
+          onclick="closeLightbox()"
+          aria-label="Cerrar visor fotográfico"
+          class="rounded-none inline-flex items-center gap-2 border border-[#1F241F] bg-[#F7F3EC] text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-3.5 py-2 transition-colors cursor-pointer"
+        >
+          <span>CERRAR</span>
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Imagen completa sin recorte -->
+      <div class="bg-[#1F241F] flex items-center justify-center p-2 sm:p-4 overflow-hidden flex-1 min-h-0">
+        <img
+          id="lightbox-image"
+          src=""
+          alt=""
+          class="max-h-[68vh] w-auto max-w-full object-contain block"
+        />
+      </div>
+
+      <!-- Pie técnico + navegación -->
+      <div class="bg-[#F7F3EC] border-t border-[#1F241F]/25 px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+        <p id="lightbox-caption" class="font-mono font-semibold text-xs uppercase tracking-[0.11em] text-[#1F241F]">
+          LÁMINA 01
+        </p>
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onclick="stepLightbox(-1)"
+            class="rounded-none flex-1 sm:flex-none border border-[#1F241F] bg-[#EDE4D8] text-[#1F241F] hover:bg-[#1F241F] hover:text-[#EDE4D8] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-4 py-2 transition-colors cursor-pointer"
+          >
+            ← ANTERIOR
+          </button>
+          <button
+            type="button"
+            onclick="stepLightbox(1)"
+            class="rounded-none flex-1 sm:flex-none border border-[#1F241F] bg-[#1F241F] text-[#EDE4D8] hover:bg-transparent hover:text-[#1F241F] font-mono font-semibold text-xs uppercase tracking-[0.12em] px-4 py-2 transition-colors cursor-pointer"
+          >
+            SIGUIENTE →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts: galerías por habitación, modal, archivo fotográfico lightbox, alertas y menú móvil -->
+  <script>
+    function showDemoAlert() {
+      alert(
+        'Esta es una versión de demostración creada por Nehuen para Indómito Casa de Montaña. En la versión final este botón llevará directo a tu canal de reservas o WhatsApp.'
+      );
+    }
+
+    var ROOM_DATA = {
+      'bella-vista': {
+        number: '01',
+        meta: 'PRIVADA · 2 PERSONAS · BAÑO PRIVADO',
+        title: 'HABITACIÓN PRIVADA "BELLA VISTA"',
+        description:
+          'Habitación privada con baño privado para 2 personas, luminosa y cálida, rodeada de ventanales con vista al bosque. Configurable con cama matrimonial o dos camas individuales según tu preferencia, combinando privacidad absoluta con la energía de la casa.',
+        photos: [
+          {
+            src: 'bella_vista.jpg',
+            alt: 'Habitación Privada Bella Vista con techo inclinado de madera y ventanales al bosque',
+            caption: 'BELLA VISTA — HABITACIÓN PRINCIPAL CON VENTANALES AL BOSQUE',
+          },
+          {
+            src: 'fotos/bella_vista_2.jpg',
+            alt: 'Habitación Privada Bella Vista con salida al balcón',
+            caption: 'BELLA VISTA — CAMA MATRIMONIAL Y SALIDA AL BALCÓN',
+          },
+          {
+            src: 'fotos/bella_vista_3.jpg',
+            alt: 'Habitación Privada Bella Vista perspectiva interior hacia el balcón de madera',
+            caption: 'BELLA VISTA — PERSPECTIVA HACIA LA GALERÍA DE MADERA',
+          },
+          {
+            src: 'fotos/vista_balcon.jpg',
+            alt: 'Puertas abiertas del balcón mirando hacia el Lago Gutiérrez y la montaña',
+            caption: 'BELLA VISTA — VISTA DESDE EL BALCÓN HACIA EL LAGO GUTIÉRREZ',
+          },
+        ],
+        specs: [
+          { label: 'CONFIGURACIÓN', value: 'Matrimonial o 2 individuales' },
+          { label: 'BAÑO', value: 'Privado completo en suite' },
+        ],
+        features: [
+          'Baño privado completo dentro de la habitación',
+          'Configurable en cama matrimonial o 2 camas individuales',
+          'Desayuno casero hecho en el momento cada mañana',
+          'Espacio propio asignado en alacena y heladera',
+          'Calefacción, ropa de cama y ambiente silencioso',
+          'A un cruce de calle de la playa del Lago Gutiérrez',
+        ],
+      },
+      'catedral': {
+        number: '02',
+        meta: 'COMPARTIDA · 6 CAMAS INDIVIDUALES · BAÑO PRIVADO',
+        title: 'HABITACIÓN COMPARTIDA "CATEDRAL"',
+        description:
+          'Habitación luminosa de 6 camas individuales construidas en madera con cortinas de privacidad, luz de lectura individual y enchufes en cada plaza. Pensada para descansar bien y compartir viaje con comodidad, equipada con baño privado propio.',
+        photos: [
+          {
+            src: 'catedral.jpg',
+            alt: 'Habitación Compartida Catedral con camas de madera, luces individuales y cortinas de privacidad',
+            caption: 'CATEDRAL — CAMAS DE MADERA CON LUZ INDIVIDUAL Y CORTINAS',
+          },
+          {
+            src: 'fotos/catedral_2.jpg',
+            alt: 'Detalle de camas numeradas, repisas y cortinas de privacidad',
+            caption: 'CATEDRAL — DETALLE DE PLAZAS NUMERADAS, REPISAS Y CORTINAS',
+          },
+          {
+            src: 'fotos/fachada_montana.jpg',
+            alt: 'Exterior de la casa principal de madera con la montaña de fondo',
+            caption: 'CATEDRAL — ENTORNO DE CASA PRINCIPAL Y MONTAÑA',
+          },
+        ],
+        specs: [
+          { label: 'CAPACIDAD', value: '6 camas individuales' },
+          { label: 'PRIVACIDAD', value: 'Cortinas y luz individual' },
+        ],
+        features: [
+          '6 camas individuales con cortinas de privacidad',
+          'Luz de lectura, repisa y enchufes en cada cama',
+          'Baño privado completo equipado exclusivo del cuarto',
+          'Desayuno casero incluido: pan casero, huevos, frutas y más',
+          'Espacio asignado por habitación en alacena y heladera',
+          'Respeto estricto de horarios de descanso nocturno',
+        ],
+      },
+      'c4-ala-este': {
+        number: '03',
+        meta: 'COMPARTIDA · 6 CAMAS · BAÑO PRIVADO · ALA ESTE',
+        title: 'C4 COMPARTIDA DE 6 — ALA ESTE',
+        description:
+          'Habitación compartida de 6 plazas con baño privado ubicada en el Ala Este de la casa. Amplia, ordenada y muy limpia, con cortinas en cada cama y espacio de guardado en madera para que te sientas cómodo desde el primer día.',
+        photos: [
+          {
+            src: 'c4_ala_este.jpg',
+            alt: 'Habitación C4 Compartida de 6 en el Ala Este con cortinas, lockers de madera y baño privado',
+            caption: 'C4 ALA ESTE — INTERIOR CON CORTINAS Y LOCKERS DE MADERA',
+          },
+          {
+            src: 'fotos/catedral_2.jpg',
+            alt: 'Camas de madera con cortinas blancas de privacidad',
+            caption: 'C4 ALA ESTE — DETALLE DE CAMAS INDIVIDUALES Y CORTINAS',
+          },
+          {
+            src: 'fotos/ala_este_rosales.jpg',
+            alt: 'Frente del Ala Este con deck de madera y rosales blancos',
+            caption: 'C4 ALA ESTE — FACHADA DEL ALA ESTE ENTRE ROSALES',
+          },
+          {
+            src: 'fotos/ala_este_ext.jpg',
+            alt: 'Vista exterior del Ala Este rodeado de pinos y parque',
+            caption: 'C4 ALA ESTE — EXTERIOR ENTRE PINOS Y PARQUE',
+          },
+        ],
+        specs: [
+          { label: 'SECTOR', value: 'Ala Este de la casa' },
+          { label: 'SERVICIOS', value: '6 plazas · Baño propio' },
+        ],
+        features: [
+          'Ubicada en el Ala Este de la casa',
+          '6 plazas con cortinas de privacidad y guardado individual',
+          'Baño privado completo exclusivo para la habitación',
+          'Calefacción y pisos cálidos de madera',
+          'Desayuno preparado en el momento cada mañana',
+          'Espacio propio en la cocina compartida y heladera',
+        ],
+      },
+      'cuarto-ventana': {
+        number: '04',
+        meta: 'COMPARTIDA · 4 CAMAS · BAÑO PRIVADO',
+        title: 'CUARTO VENTANA',
+        description:
+          'Habitación compartida de 4 camas con baño privado dentro de la casa principal. Cómoda, silenciosa y muy luminosa, con un gran ventanal que enmarca el Lago Gutiérrez y las montañas para arrancar cada día frente al paisaje.',
+        photos: [
+          {
+            src: 'cuarto_ventana.jpg',
+            alt: 'Cuarto Ventana para 4 personas con vista directa al Lago Gutiérrez y las montañas',
+            caption: 'CUARTO VENTANA — INTERIOR CON VISTA ABIERTA AL LAGO',
+          },
+          {
+            src: 'fotos/lago_nieve.jpg',
+            alt: 'Vista invernal del Lago Gutiérrez y montañas nevadas desde la casa',
+            caption: 'CUARTO VENTANA — LAGO GUTIÉRREZ Y CERROS NEVADOS',
+          },
+          {
+            src: 'fotos/jardin_lago.jpg',
+            alt: 'Vista de verano hacia el jardín verde y el Lago Gutiérrez',
+            caption: 'CUARTO VENTANA — PARQUE Y LAGO EN VERANO',
+          },
+          {
+            src: 'fotos/vista_balcon.jpg',
+            alt: 'Balcón con vista al Lago Gutiérrez',
+            caption: 'CUARTO VENTANA — SALIDA AL BALCÓN Y PAISAJE',
+          },
+        ],
+        specs: [
+          { label: 'CAPACIDAD', value: '4 camas en casa principal' },
+          { label: 'ATMÓSFERA', value: 'Silenciosa · Vista al lago' },
+        ],
+        features: [
+          'Capacidad reducida de 4 camas en la casa principal',
+          'Ventanal abierto con vista directa al Lago Gutiérrez',
+          'Baño privado completo dentro de la habitación',
+          'Descanso nocturno silencioso y calefacción',
+          'Desayuno casero hecho en el momento para cada huésped',
+          'Alacena y sector en heladera asignados al cuarto',
+        ],
+      },
+      'la-casa': {
+        number: '05',
+        meta: 'ESPACIO COMÚN · COCINA COMPLETA',
+        title: 'LA CASA — COCINA Y ESPACIOS COMUNES',
+        description:
+          'Cocina compartida súper completa y organizada para que puedas cocinar con total comodidad durante tu viaje. Cada habitación tiene su propio espacio asignado de alacena y heladera, sumado a un comedor luminoso y áreas comunes cálidas con clima de casa de amigos.',
+        photos: [
+          {
+            src: 'la_casa.jpg',
+            alt: 'Cocina compartida completa con alacenas asignadas por habitación',
+            caption: 'LA CASA — COCINA COMPARTIDA COMPLETA CON ALACENAS POR CUARTO',
+          },
+          {
+            src: 'fotos/comedor.jpg',
+            alt: 'Comedor luminoso de madera con grandes ventanales',
+            caption: 'LA CASA — COMEDOR LUMINOSO DE DESAYUNOS',
+          },
+          {
+            src: 'fotos/living_hamacas.jpg',
+            alt: 'Salón principal con hogar de piedra, vigas de madera y hamacas colgantes',
+            caption: 'LA CASA — SALÓN PRINCIPAL, HOGAR DE PIEDRA Y HAMACAS',
+          },
+          {
+            src: 'fotos/living_guitarra.jpg',
+            alt: 'Living con sillones, guitarra y ventanal hacia el jardín',
+            caption: 'LA CASA — LIVING DE LECTURA, MÚSICA Y DESCANSO',
+          },
+          {
+            src: 'fotos/hogar_fuego.jpg',
+            alt: 'Hogar a leña encendido al atardecer',
+            caption: 'LA CASA — HOGAR A LEÑA ENCENDIDO',
+          },
+          {
+            src: 'fotos/invierno_ventana.jpg',
+            alt: 'Paisaje nevado visto desde la ventana de la cocina',
+            caption: 'LA CASA — MAÑANA DE NIEVE DESDE LA COCINA',
+          },
+        ],
+        specs: [
+          { label: 'ORGANIZACIÓN', value: 'Alacena y heladera por cuarto' },
+          { label: 'MAÑANAS', value: 'Desayuno casero al momento' },
+        ],
+        features: [
+          'Cocina equipada completa: horno, hornallas, vajilla y utensilios',
+          'Espacio de alacena y heladera asignado a cada habitación',
+          'Desayuno al momento: pan casero, huevos revueltos, dulce de frambuesa, queso crema y frutas',
+          'Comedor amplio, living de montaña y espacios para compartir o leer',
+          'Jardín abierto con entorno de bosque y montaña',
+          'Almacenes del barrio y playa del lago a pocos pasos',
+        ],
+      },
+    };
+
+    var ARCHIVE_PHOTOS = [
+      {
+        src: 'fotos/casa_panoramica.jpg',
+        alt: 'Panorámica de Indómito Casa de Montaña y su jardín al atardecer',
+        caption: '01 / PANORÁMICA GENERAL — CASA PRINCIPAL Y JARDÍN AL ATARDECER',
+      },
+      {
+        src: 'fotos/living_hamacas.jpg',
+        alt: 'Salón principal con hogar de piedra, vigas de madera y hamacas colgantes',
+        caption: '02 / SALÓN PRINCIPAL — HOGAR DE PIEDRA, VIGAS Y HAMACAS',
+      },
+      {
+        src: 'fotos/lago_nieve.jpg',
+        alt: 'Vista del Lago Gutiérrez y cerros nevados desde el balcón',
+        caption: '03 / LAGO GUTIÉRREZ Y CUMBRES NEVADAS DESDE EL BALCÓN',
+      },
+      {
+        src: 'fotos/comedor.jpg',
+        alt: 'Comedor luminoso de madera con ventanales hacia el jardín',
+        caption: '04 / COMEDOR LUMINOSO PARA DESAYUNOS Y SOBREMESAS',
+      },
+      {
+        src: 'fotos/hogar_fuego.jpg',
+        alt: 'Hogar a leña encendido en la casa de montaña',
+        caption: '05 / HOGAR A LEÑA ENCENDIDO AL VOLVER DE LA MONTAÑA',
+      },
+      {
+        src: 'fotos/jardin_lago.jpg',
+        alt: 'Jardín verde con kayak rojo mirando al Lago Gutiérrez y montañas',
+        caption: '06 / JARDÍN DE VERANO CON VISTA DIRECTA AL LAGO GUTIÉRREZ',
+      },
+      {
+        src: 'fotos/living_guitarra.jpg',
+        alt: 'Rincón de sillones, guitarra y ventanal hacia los árboles',
+        caption: '07 / LIVING DE MONTAÑA — LIBROS, SILLONES Y GUITARRA',
+      },
+      {
+        src: 'fotos/ala_este_rosales.jpg',
+        alt: 'Ala Este de madera rodeada de rosales blancos en verano',
+        caption: '08 / ALA ESTE ENTRE ROSALES BLANCOS Y DECK DE MADERA',
+      },
+      {
+        src: 'fotos/invierno_ventana.jpg',
+        alt: 'Vista nevada de la montaña desde la ventana de la cocina',
+        caption: '09 / DÍA DE NIEVE VISTO DESDE LA VENTANA DE LA COCINA',
+      },
+      {
+        src: 'fotos/entrada_casa.jpg',
+        alt: 'Entrada de madera de Indómito Casa de Montaña',
+        caption: '10 / ENTRADA PRINCIPAL DE INDÓMITO CASA DE MONTAÑA',
+      },
+    ];
+
+    var cardActivePhotoIndex = {
+      'bella-vista': 0,
+      'catedral': 0,
+      'c4-ala-este': 0,
+      'cuarto-ventana': 0,
+      'la-casa': 0,
+    };
+
+    var activeModalRoomId = null;
+    var activeModalPhotoIndex = 0;
+    var activeLightboxIndex = 0;
+    var lastFocusedElement = null;
+
+    function padTwo(n) {
+      return n < 10 ? '0' + n : String(n);
+    }
+
+    function selectCardPhoto(roomId, photoIndex, clickedBtn) {
+      var data = ROOM_DATA[roomId];
+      if (!data || !data.photos[photoIndex]) return;
+
+      cardActivePhotoIndex[roomId] = photoIndex;
+      var photo = data.photos[photoIndex];
+
+      var mainImg = document.getElementById('card-main-' + roomId);
+      if (mainImg) {
+        mainImg.src = photo.src;
+        mainImg.alt = photo.alt;
+      }
+
+      var counter = document.getElementById('card-counter-' + roomId);
+      if (counter) {
+        counter.textContent = 'FOTO ' + padTwo(photoIndex + 1) + ' / ' + padTwo(data.photos.length);
+      }
+
+      var thumbs = document.querySelectorAll('.card-thumb-' + roomId);
+      thumbs.forEach(function (btn, idx) {
+        if (idx === photoIndex) {
+          btn.classList.remove('border', 'border-[#1F241F]/30', 'opacity-75');
+          btn.classList.add('border-2', 'border-[#1F241F]');
+        } else {
+          btn.classList.remove('border-2', 'border-[#1F241F]');
+          btn.classList.add('border', 'border-[#1F241F]/30', 'opacity-75');
+        }
+      });
+    }
+
+    function renderModalPhoto(photoIndex) {
+      var data = ROOM_DATA[activeModalRoomId];
+      if (!data) return;
+
+      var total = data.photos.length;
+      activeModalPhotoIndex = ((photoIndex % total) + total) % total;
+      var photo = data.photos[activeModalPhotoIndex];
+
+      var imgEl = document.getElementById('modal-room-image');
+      imgEl.src = photo.src;
+      imgEl.alt = photo.alt;
+
+      document.getElementById('modal-photo-counter').textContent =
+        padTwo(activeModalPhotoIndex + 1) + ' / ' + padTwo(total);
+      document.getElementById('modal-room-caption').textContent = photo.caption;
+
+      var thumbButtons = document.querySelectorAll('.modal-thumb-btn');
+      thumbButtons.forEach(function (btn, idx) {
+        if (idx === activeModalPhotoIndex) {
+          btn.classList.remove('border', 'border-[#1F241F]/30', 'opacity-65');
+          btn.classList.add('border-2', 'border-[#1F241F]');
+        } else {
+          btn.classList.remove('border-2', 'border-[#1F241F]');
+          btn.classList.add('border', 'border-[#1F241F]/30', 'opacity-65');
+        }
+      });
+    }
+
+    function stepModalPhoto(delta) {
+      if (!activeModalRoomId) return;
+      renderModalPhoto(activeModalPhotoIndex + delta);
+    }
+
+    function openRoomModal(roomId) {
+      var data = ROOM_DATA[roomId];
+      var modal = document.getElementById('room-modal');
+      if (!data || !modal) return;
+
+      lastFocusedElement = document.activeElement;
+      activeModalRoomId = roomId;
+
+      document.getElementById('modal-room-number').textContent = data.number;
+      document.getElementById('modal-room-meta').textContent = data.meta;
+      document.getElementById('modal-room-title').textContent = data.title;
+      document.getElementById('modal-room-description').textContent = data.description;
+
+      var thumbsEl = document.getElementById('modal-room-thumbs');
+      var gridColsClass = data.photos.length === 3 ? 'grid-cols-3' : data.photos.length >= 6 ? 'grid-cols-6' : 'grid-cols-4';
+      thumbsEl.className = 'mt-3 grid gap-2 ' + gridColsClass;
+      thumbsEl.innerHTML = data.photos
+        .map(function (photo, idx) {
+          return (
+            '<button type="button" onclick="renderModalPhoto(' +
+            idx +
+            ')" class="modal-thumb-btn border border-[#1F241F]/30 opacity-65 hover:opacity-100 bg-[#D6C2AA] aspect-[4/3] overflow-hidden cursor-pointer transition-opacity">' +
+            '<img src="' +
+            photo.src +
+            '" alt="' +
+            photo.alt +
+            '" class="w-full h-full object-cover block" />' +
+            '</button>'
+          );
+        })
+        .join('');
+
+      renderModalPhoto(cardActivePhotoIndex[roomId] || 0);
+
+      var specsEl = document.getElementById('modal-room-specs');
+      specsEl.innerHTML = data.specs
+        .map(function (spec, idx) {
+          var padClass = idx === 0 ? 'py-3.5 pr-4' : 'py-3.5 pl-4';
+          return (
+            '<div class="' +
+            padClass +
+            '">' +
+            '<dt class="font-mono font-semibold text-[11px] uppercase tracking-[0.12em] text-[#2C332C]">' +
+            spec.label +
+            '</dt>' +
+            '<dd class="font-sans text-[15px] font-semibold text-[#1F241F] mt-1">' +
+            spec.value +
+            '</dd>' +
+            '</div>'
+          );
+        })
+        .join('');
+
+      var featuresEl = document.getElementById('modal-room-features');
+      featuresEl.innerHTML = data.features
+        .map(function (item) {
+          return (
+            '<li class="py-3 flex items-start gap-3 font-sans text-[15px] leading-snug text-[#1F241F]">' +
+            '<i data-lucide="check" class="w-4 h-4 shrink-0 mt-0.5 text-[#1F241F] stroke-[2.2]"></i>' +
+            '<span>' +
+            item +
+            '</span>' +
+            '</li>'
+          );
+        })
+        .join('');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      var closeBtn = document.getElementById('modal-close-btn');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeRoomModal() {
+      var modal = document.getElementById('room-modal');
+      if (!modal || modal.classList.contains('hidden')) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      activeModalRoomId = null;
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+    }
+
+    function handleModalBackdropClick(event) {
+      if (event.target && event.target.id === 'room-modal') {
+        closeRoomModal();
+      }
+    }
+
+    function handleCardKeydown(event, roomId) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openRoomModal(roomId);
+      }
+    }
+
+    /* Lightbox del Archivo Fotográfico */
+    function renderLightbox(index) {
+      var total = ARCHIVE_PHOTOS.length;
+      activeLightboxIndex = ((index % total) + total) % total;
+      var item = ARCHIVE_PHOTOS[activeLightboxIndex];
+
+      var img = document.getElementById('lightbox-image');
+      img.src = item.src;
+      img.alt = item.alt;
+
+      document.getElementById('lightbox-counter').textContent =
+        'ARCHIVO · ' + padTwo(activeLightboxIndex + 1) + ' / ' + padTwo(total);
+      document.getElementById('lightbox-caption').textContent = item.caption;
+    }
+
+    function openLightbox(index) {
+      var lb = document.getElementById('archive-lightbox');
+      if (!lb) return;
+      lastFocusedElement = document.activeElement;
+      renderLightbox(index);
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+
+      var closeBtn = document.getElementById('lightbox-close-btn');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      var lb = document.getElementById('archive-lightbox');
+      if (!lb || lb.classList.contains('hidden')) return;
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+    }
+
+    function stepLightbox(delta) {
+      renderLightbox(activeLightboxIndex + delta);
+    }
+
+    function handleLightboxBackdropClick(event) {
+      if (event.target && event.target.id === 'archive-lightbox') {
+        closeLightbox();
+      }
+    }
+
+    function handleLightboxKeydown(event, index) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openLightbox(index);
+      }
+    }
+
+    document.addEventListener('keydown', function (event) {
+      var modal = document.getElementById('room-modal');
+      var lb = document.getElementById('archive-lightbox');
+      var isModalOpen = modal && !modal.classList.contains('hidden');
+      var isLightboxOpen = lb && !lb.classList.contains('hidden');
+
+      if (event.key === 'Escape') {
+        if (isModalOpen) closeRoomModal();
+        if (isLightboxOpen) closeLightbox();
+      } else if (event.key === 'ArrowLeft') {
+        if (isModalOpen) stepModalPhoto(-1);
+        if (isLightboxOpen) stepLightbox(-1);
+      } else if (event.key === 'ArrowRight') {
+        if (isModalOpen) stepModalPhoto(1);
+        if (isLightboxOpen) stepLightbox(1);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      var toggleBtn = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var iconOpen = document.getElementById('icon-menu-open');
+      var iconClose = document.getElementById('icon-menu-close');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setMenuState(isOpen) {
+        if (!mobileMenu || !toggleBtn) return;
+        mobileMenu.classList.toggle('hidden', !isOpen);
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+        if (iconOpen && iconClose) {
+          iconOpen.classList.toggle('hidden', isOpen);
+          iconClose.classList.toggle('hidden', !isOpen);
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          var isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+          setMenuState(!isCurrentlyOpen);
+        });
+      }
+
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuState(false);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
